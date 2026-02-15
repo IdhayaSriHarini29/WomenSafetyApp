@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I'm Safe - Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <header class="dashboard-header">
+    <h1>Welcome, User</h1>
+    <a href="index.html" class="logout-btn">Logout</a>
+  </header>
+
+  <main class="dashboard">
+
+    <!-- 🚨 SOS Section -->
+    <section class="sos-section">
+      <button id="sosBtn" class="sos-btn">🚨 Tap to Send SOS</button>
+      <div class="feature-img">
+        <img src="/assets/EmergencySOS.png" alt="SOS Image" />
+      </div>
+    </section>
+
+    <!-- 🧭 Feature Grid -->
+    <section class="features-grid">
+
+      <div class="feature-card">
+        <!-- Inside dashboard.html -->
+    <button class="feature-btn" onclick="sendLiveLocation()">📍 Live Location</button>
+
+        <div class="feature-img">
+          <img src="assets/Location.png" alt="Live Location" />
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <button class="feature-btn" onclick="toggleContacts()">📞 Trusted Contacts</button>
+        <div class="trusted-contacts" id="trusted-contacts" style="display: none;">
+        <form id="contact-form">
+            <input type="text" id="contact-name" placeholder="Name" required />
+            <input type="tel" id="contact-number" placeholder="WhatsApp Number (e.g. 919654106315)" required />
+            <button type="submit">Add Contact</button>
+        </form>
+        <ul id="contacts-list"></ul>
+        </div>
+
+        <div class="feature-img">
+          <img src="assets/TrustedContacts.png" alt="Contacts" />
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <button class="feature-btn" onclick="toggleSiren()">📝 Siren Alert</button>
+        <div class="feature-img">
+          <img src="assets/SirenAlert.png" alt="Siren Alert" />
+        </div>
+      </div>
+
+      <!-- In your Self Defence feature-card -->
+        <div class="feature-card">
+        <a href="selfdefence.html">
+            <button class="feature-btn">📊 Self Defence Tips</button>
+        </a>
+        <div class="feature-img">
+            <img src="assets/SelfDefenceTips.png" alt="Self Defence Tips" />
+        </div>
+        </div>
+
+      
+
+        <div class="feature-card">
+        <a href="fakecall.html">
+            <button class="feature-btn">📚 Fake Call</button>
+        </a>
+        <div class="feature-img">
+            <img src="assets/FakeCall.png" alt="Fake Call" />
+        </div>
+        </div>
+
+
+      <div class="feature-card">
+        <a href="hidden-camera.html">
+            <button id="hiddenCameraBtn" class="feature-btn">🆘 Hidden Camera</button>
+        </a>
+        <div class="feature-img">
+            <img src="/assets/HiddenCamera.png" alt="Hidden Camera" />
+        </div>
+        </div>
+
+
+      <div class="feature-card">
+        <a href="report.html">
+            <button class="feature-btn">📴 Report Incident</button>
+        </a>
+        <div class="feature-img">
+            <img src="assets/ReportIncident.png" alt="Report Incident" />
+        </div>
+        </div>
+
+
+    </section> <!-- End of .features-grid -->
+
+    <!-- 🌍 Mini Map Section -->
+    <section class="map-section">
+            <div class="feature-card">
+        <a href="minimap.html">
+            <button class="feature-btn">📍 Mini Map</button>
+        </a>
+        <div class="feature-img">
+            <img src="assets/MiniMap.png" alt="Mini Map" />
+        </div>
+        </div>
+
+    </section>
+    
+      <!-- ℹ️ About Us Section -->
+    <section class="about-section">
+    <div class="feature-card">
+        <a href="about.html">
+            <button class="feature-btn">📍 About Us</button>
+        </a>
+        <div class="feature-img">
+            <img src="assets/AboutUs.png" alt="About Us" />
+        </div>
+        </div>
+        </section>
+
+
+  </main>
+  <script src="js/location.js"></script>
+  <script src="js/contacts.js"></script>
+    <script src="js/siren.js"></script>
+    <script src="js/dashboard.js"></script>
+    
+    <!-- 🔻 Footer -->
+    <footer class="dashboard-footer">
+  <p>🌸 Empowered Women, Safer World.</p>
+  <p>Made with ❤️ by <strong>01010011 01101001 01100100 01100100 01101000 01100001 01110010 01110100 01101000</strong> | © 2025 I’m Safe</p>
+    </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,166 @@
+/* Reset & Base */
+body {
+  margin: 0;
+  background: url("/images/background.png") no-repeat center center/cover;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Header */
+.dashboard-header {
+  background-color: #e91e62d5;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logout-btn {
+  background: white;
+  color: #e91e63;
+  padding: 8px 16px;
+  border-radius: 9px;
+  text-decoration: none;
+}
+
+a.logout-btn:hover {
+  background-color: rgba(255, 255, 255, 0.952);
+  border: 1px solid grey;
+  transform: scale(1.04);
+}
+
+/* Main Dashboard */
+.dashboard {
+  padding: 20px;
+  margin: 20px;
+}
+
+/* 🚨 SOS Section */
+.sos-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.sos-btn {
+  background-color: red;
+  color: white;
+  padding: 20px 40px;
+  font-size: 22px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.sos-btn:hover {
+  background-color: rgb(206, 3, 3);
+}
+
+.feature-img img {
+  width: 170px;
+  height: auto;
+  margin-top: 10px;
+}
+
+/* 🧭 Feature Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.feature-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.feature-btn {
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.feature-btn:hover {
+  background-color: #c2185b;
+  transform: scale(1.04);
+}
+
+/* 🌍 Map Section */
+.map-section {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.map-btn {
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.map-btn:hover {
+  background-color: #c2185b;
+  transform: scale(1.04);
+}
+
+.map-img img {
+  width: 290px;
+  height: auto;
+  margin-top: 10px;
+  border-radius: 16px;
+}
+
+/* ℹ️ About Us Section */
+.about-section {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-btn {
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.about-btn:hover {
+  background-color: #c2185b;
+  transform: scale(1.04);
+}
+
+.about-img img {
+  width: 290px;
+  height: auto;
+  margin-top: 10px;
+  border-radius: 16px;
+}
+
+.dashboard-footer {
+  background-color: #e91e63;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  font-size: 14px;
+}
+
+.dashboard-footer p {
+  margin: 5px;
+}

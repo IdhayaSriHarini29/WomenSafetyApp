@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff0f5;
+}
+
+.header {
+  background-color: #e91e63;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background: white;
+  color: #e91e63;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+#map {
+  height: 80vh;
+  width: 100%;
+}

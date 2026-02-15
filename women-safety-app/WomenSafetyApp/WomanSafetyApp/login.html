@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>I'm Safe - Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="login-container">
+    <h1><span>Welcome to</span> I’m Safe</h1>
+    <p class="subtitle">Women's Safety App</p>
+
+    <!-- Email/Password Login -->
+    <form id="loginForm" class="login-form">
+      <input type="email" name="email" placeholder="Email" required />
+      <input type="password" name="password" placeholder="Password" required />
+      <a href="#" class="forgot-link">Forgot Password?</a>
+      <button type="submit">Login</button>
+    </form>
+
+    <!-- Divider -->
+    <div class="divider"><span>OR</span></div>
+
+    <!-- OTP Login -->
+    <form id="otpForm" class="otp-form">
+      <input type="tel" name="phone" placeholder="Enter mobile number" required />
+      <button type="submit">Send OTP</button>
+    </form>
+
+    <!-- Google Login -->
+    <button id="googleLoginBtn" class="google-btn">
+      <img src="https://img.icons8.com/color/16/000000/google-logo.png" alt="Google logo" />
+      Login with Google
+    </button>
+
+    <p class="signup-link">Don’t have an account? <a href="#">Sign up</a></p>
+  </div>
+
+  <!--  JS Redirect Script -->
+  <script>
+    // Email/password login form
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      window.location.href = "dashboard.html";
+    });
+
+    // OTP login form
+    document.getElementById("otpForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      window.location.href = "dashboard.html";
+    });
+
+    // Google login fake!! taki login ho jaye 🥲
+    document.getElementById("googleLoginBtn").addEventListener("click", function (e) {
+      e.preventDefault();
+      window.location.href = "dashboard.html";
+    });
+  </script>
+</body>
+</html>

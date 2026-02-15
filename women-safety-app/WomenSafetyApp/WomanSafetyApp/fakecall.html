@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fake Call - I'm Safe</title>
+  <link rel="stylesheet" href="fakecall.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>📞 Schedule Fake Call</h2>
+    <p>Select how many seconds before the fake call appears:</p>
+    <select id="delay">
+      <option value="5">5 seconds</option>
+      <option value="10">10 seconds</option>
+      <option value="15">15 seconds</option>
+    </select>
+    <button onclick="scheduleFakeCall()">Start</button>
+  </div>
+
+  <div id="fake-call" class="fake-call hidden">
+    <div class="caller-info">
+      <h3>Modi</h3>
+      <p>📞 Incoming Call...</p>
+    </div>
+    <button class="answer-btn" onclick="answerCall()">Answer</button>
+  </div>
+
+  <script src="js/fakecall.js"></script>
+</body>
+</html>

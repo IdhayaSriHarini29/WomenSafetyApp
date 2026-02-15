@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Report Incident - I'm Safe</title>
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+
+  <div class="report-container">
+    <h2>📴 Report an Incident</h2>
+
+    <form id="reportForm">
+      <textarea id="description" placeholder="Describe what happened..." required></textarea>
+
+      <input type="file" id="image" accept="image/*">
+
+      <button type="button" onclick="getLocation()">📍 Add My Location</button>
+      <input type="text" id="location" placeholder="Location" readonly>
+
+      <button type="submit">🚨 Submit Report</button>
+    </form>
+
+    <p id="successMsg" class="success-msg"></p>
+    <a class="back-btn" href="dashboard.html">← Back to Dashboard</a>
+  </div>
+
+  <script src="js/report.js"></script>
+</body>
+</html>
